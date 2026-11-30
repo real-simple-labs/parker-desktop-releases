@@ -2,6 +2,10 @@
 
 What changed in each version, newest first.
 
+## 1.0.58 - 2026-11-30
+
+- Right-click a folder or file name above the files to copy a link that opens it
+
 ## 1.0.57 - 2026-11-27
 
 - Small fixes and improvements.
