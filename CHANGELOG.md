@@ -2,6 +2,11 @@
 
 What changed in each version, newest first.
 
+## 1.0.60 - 2026-12-07
+
+- Right-click an item in the sidebar to open it in a new tab
+- Links in a document to other files of the brain open those files
+
 ## 1.0.59 - 2026-12-03
 
 - Small fixes and improvements.
