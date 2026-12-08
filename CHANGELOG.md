@@ -2,6 +2,10 @@
 
 What changed in each version, newest first.
 
+## 1.0.61 - 2026-12-08
+
+- Small fixes and improvements.
+
 ## 1.0.60 - 2026-12-07
 
 - Right-click an item in the sidebar to open it in a new tab
