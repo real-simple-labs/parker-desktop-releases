@@ -2,6 +2,10 @@
 
 What changed in each version, newest first.
 
+## 1.0.62 - 2026-12-10
+
+- Small fixes and improvements.
+
 ## 1.0.61 - 2026-12-08
 
 - Small fixes and improvements.
