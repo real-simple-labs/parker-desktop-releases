@@ -2,6 +2,10 @@
 
 What changed in each version, newest first.
 
+## 1.0.64 - 2026-12-21
+
+- Choose who can edit a brain or a folder, so everyone else can only view it
+
 ## 1.0.63 - 2026-12-17
 
 - The sidebar switches to Studio's pages when you open Workspace (Mac)
