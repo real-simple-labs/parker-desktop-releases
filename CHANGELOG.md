@@ -2,6 +2,10 @@
 
 What changed in each version, newest first.
 
+## 1.0.67 - 2026-12-28
+
+- See who can edit, view or not open each folder of a brain, and change it in one place
+
 ## 1.0.66 - 2026-12-28
 
 - Small fixes and improvements.
