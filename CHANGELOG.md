@@ -2,6 +2,10 @@
 
 What changed in each version, newest first.
 
+## 1.0.66 - 2026-12-28
+
+- Small fixes and improvements.
+
 ## 1.0.65 - 2026-12-21
 
 - Changes you make to a view-only file while it is being put back are kept
