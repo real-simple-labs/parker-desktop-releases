@@ -2,6 +2,11 @@
 
 What changed in each version, newest first.
 
+## 1.0.68 - 2026-12-29
+
+- Parker asks you before it shares a file with private information in it
+- Parker comes to the front when a brain stops syncing or needs your answer
+
 ## 1.0.67 - 2026-12-28
 
 - See who can edit, view or not open each folder of a brain, and change it in one place
