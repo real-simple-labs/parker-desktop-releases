@@ -2,6 +2,10 @@
 
 What changed in each version, newest first.
 
+## 1.0.69 - 2026-12-29
+
+- Small fixes and improvements.
+
 ## 1.0.68 - 2026-12-29
 
 - Parker asks you before it shares a file with private information in it
