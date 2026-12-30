@@ -2,6 +2,10 @@
 
 What changed in each version, newest first.
 
+## 1.0.76 - 2026-12-30
+
+- Find any folder and see who it is limited to in one list, in Who has access
+
 ## 1.0.75 - 2026-12-30
 
 - Small fixes and improvements.
