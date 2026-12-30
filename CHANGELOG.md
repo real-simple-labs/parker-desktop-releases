@@ -2,6 +2,10 @@
 
 What changed in each version, newest first.
 
+## 1.0.75 - 2026-12-30
+
+- Small fixes and improvements.
+
 ## 1.0.74 - 2026-12-30
 
 - Choose who sees each file with private information, for several files in one window
