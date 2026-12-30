@@ -2,6 +2,11 @@
 
 What changed in each version, newest first.
 
+## 1.0.70 - 2026-12-29
+
+- Parker checks new text for pay, health, legal and secret company plans before your team gets it
+- Parker warns you when a private file has a public link, before it shares the file
+
 ## 1.0.69 - 2026-12-29
 
 - Small fixes and improvements.
