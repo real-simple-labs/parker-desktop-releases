@@ -2,6 +2,10 @@
 
 What changed in each version, newest first.
 
+## 1.0.78 - 2026-12-31
+
+- Small fixes and improvements.
+
 ## 1.0.77 - 2026-12-30
 
 - Change who has access also in a brain that is read-only on your computer
