@@ -2,6 +2,10 @@
 
 What changed in each version, newest first.
 
+## 1.0.79 - 2026-12-31
+
+- Choosing Quit in the Dock keeps Parker in the menu bar, so your files keep syncing (Mac)
+
 ## 1.0.78 - 2026-12-31
 
 - Small fixes and improvements.
