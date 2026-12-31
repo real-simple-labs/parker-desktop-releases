@@ -2,6 +2,10 @@
 
 What changed in each version, newest first.
 
+## 1.0.77 - 2026-12-30
+
+- Change who has access also in a brain that is read-only on your computer
+
 ## 1.0.76 - 2026-12-30
 
 - Find any folder and see who it is limited to in one list, in Who has access
