@@ -2,6 +2,10 @@
 
 What changed in each version, newest first.
 
+## 1.0.84 - 2027-01-01
+
+- With many brains, each one is up to date sooner after you start Parker
+
 ## 1.0.83 - 2027-01-01
 
 - Small fixes and improvements.
