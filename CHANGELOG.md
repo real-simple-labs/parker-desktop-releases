@@ -2,6 +2,10 @@
 
 What changed in each version, newest first.
 
+## 1.0.81 - 2027-01-01
+
+- Small fixes and improvements.
+
 ## 1.0.80 - 2027-01-01
 
 - Small fixes and improvements.
