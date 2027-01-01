@@ -2,6 +2,10 @@
 
 What changed in each version, newest first.
 
+## 1.0.82 - 2027-01-01
+
+- Undo one change in the history of a file or brand, and keep everything changed after it
+
 ## 1.0.81 - 2027-01-01
 
 - Small fixes and improvements.
